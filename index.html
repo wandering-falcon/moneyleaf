@@ -3,27 +3,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moneyleaf – private expense tracker for Android</title>
 <meta name="description" content="Moneyleaf is a fast, private expense tracker for Android. Your data stays on your phone, with optional backup to your own Google Drive.">
-<style>
-body{font-family:system-ui,-apple-system,Roboto,sans-serif;max-width:720px;margin:0 auto;padding:24px 20px 64px;line-height:1.6;color:#1b1c1c}
-h1{color:#00695C;font-size:1.8rem} h2{margin-top:2rem;font-size:1.2rem;color:#00695C}
-code{background:#eef5f3;padding:1px 5px;border-radius:4px} a{color:#00796B}
-nav a{margin-right:16px}
-@media (prefers-color-scheme:dark){body{background:#121414;color:#e2e3e2} h1,h2,a{color:#80CBC4} code{background:#1f2a28}}
-</style></head><body>
-<nav><a href="/">Metrolabs</a><a href="index.html">Home</a><a href="privacy-policy.html">Privacy policy</a></nav>
-<h1>Moneyleaf</h1>
-<p><strong>Moneyleaf is a personal expense tracker for Android.</strong> You record what you spend (amount, category, date, an optional note and payment method) and the app shows where your money goes: daily and monthly totals, a dashboard, trends across months and budgets. Everything is stored on your own phone. No account or sign-up is needed.</p>
-
-<h2>What the app does</h2>
-<ul>
-<li>Add an expense in three taps with a number pad, categories and payment method (UPI, cash, card, bank transfer)</li>
-<li>History, search, a monthly dashboard and trends across months</li>
-<li>Monthly budgets, with a warning at 80% and when you go over</li>
-<li>Export any month to an Excel file you can save or share</li>
-<li>Optional backup to your own Google Drive</li>
-<li>App lock with face, fingerprint or phone PIN, and a home-screen widget</li>
-</ul>
-
+<link rel="canonical" href="https://metrolabs.in/moneyleaf/">
+<meta property="og:title" content="Moneyleaf"><meta property="og:description" content="A fast, private expense tracker for Android.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://metrolabs.in/moneyleaf/">
+<meta property="og:image" content="https://metrolabs.in/moneyleaf/icon-192.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<style>:root{--brand:#00695C;--brand-dark:#80CBC4;--hero:#A5EEDD;--hero-ink:#00352D;--pop:#00564A;--pop-ink:#fff;--end:#00564A;--end-ink:#fff;--end-pop:#A5EEDD;--end-pop-ink:#00352D;--tint:#EFFAF6}</style>
+</head><body>
+<div class="hero"><div class="wrap">
+<nav class="nav"><a class="home" href="/">Metrolabs</a><a href="#features">Features</a><a href="privacy-policy.html">Privacy policy</a></nav>
+<div class="hero-in">
+<div class="hero-text">
+<div class="brand"><img src="icon-192.png" width="52" height="52" alt="">Moneyleaf</div>
+<h1>Know where your money goes</h1>
+<p class="lead">Moneyleaf is a personal expense tracker. Type the amount, tap a category, save. Everything stays on your own phone.</p>
+<!-- When the app is live on Google Play, replace the span and note below with:
+<a class="store" href="https://play.google.com/store/apps/details?id=in.metrolabs.moneyleaf">Get it on Google Play</a>
+and do the same at the end of the page. -->
+<span class="store soon">Coming soon to Google Play</span>
+<p class="store-note">For Android phones. No account or sign-up.</p>
+</div>
+<div class="duo">
+<figure class="phone"><img src="images/2-dashboard.webp" width="720" height="1600" alt="Moneyleaf dashboard: ₹12,930 spent in December, with budgets for shopping and eating out"></figure>
+<figure class="phone"><img src="images/1-add.webp" width="720" height="1600" alt="Adding an expense of ₹450 for eating out with the number pad"></figure>
+</div>
+</div></div></div>
+<main>
+<section class="look" aria-labelledby="look"><div class="wrap">
+<h2 id="look">From three taps to the whole picture</h2>
+<p class="sub">You record what you spend. Moneyleaf adds it up by day, month and category.</p>
+<div class="shots" tabindex="0" role="group" aria-label="Screenshots">
+<figure><div class="phone"><img src="images/2-dashboard.webp" width="720" height="1600" loading="lazy" alt="Dashboard with the month's total, daily average and budgets"></div><figcaption>The month so far, and what is left in each budget.</figcaption></figure>
+<figure><div class="phone"><img src="images/4-history.webp" width="720" height="1600" loading="lazy" alt="History of December expenses grouped by day"></div><figcaption>Every expense by day, with filters and search.</figcaption></figure>
+<figure><div class="phone"><img src="images/3-dashboard_charts.webp" width="720" height="1600" loading="lazy" alt="Ring chart of spending by category, compared with last month"></div><figcaption>Each category's share, next to last month.</figcaption></figure>
+<figure><div class="phone"><img src="images/5-trends.webp" width="720" height="1600" loading="lazy" alt="Trends screen with six months of spending as bars"></div><figcaption>Six months, twelve months or all of it.</figcaption></figure>
+</div></div></section>
+<section id="features"><div class="wrap">
+<h2>Small enough to use every day</h2>
+<ul class="features">
+<li><h3>Budgets that speak up</h3><p>Set a monthly budget, overall or per category. You get a warning at 80% and when you go over.</p></li>
+<li><h3>Home-screen widget</h3><p>See today's and this month's spending, and add an expense without looking for the app.</p></li>
+<li><h3>Export to Excel</h3><p>Turn any month into an Excel file that you can save or share.</p></li>
+<li><h3>App lock</h3><p>Open it with your face, fingerprint or phone PIN. You can hide the amounts too.</p></li>
+<li><h3>Backup you own</h3><p>Turn on backup to your own Google Drive, and restore it on a new phone.</p></li>
+<li><h3>Rupees and 35+ other currencies</h3><p>Pay by UPI, cash, card or bank transfer, and record which one it was.</p></li>
+</ul></div></section>
+<section class="plain"><div class="wrap cols">
+<div>
 <h2>How Moneyleaf uses Google data</h2>
 <p>Moneyleaf uses Google sign-in for one purpose only: to back up and restore your expense data in your own Google Drive, if you turn backup on.</p>
 <ul>
@@ -31,10 +59,16 @@ nav a{margin-right:16px}
 <li>Your email address is shown in the app so you know which account holds your backups.</li>
 </ul>
 <p>Moneyleaf cannot see any other files in your Drive. Backups go directly from your phone to your Drive and are never sent to the developer or anyone else. Data from Google APIs is not used for advertising, is not sold, and is not used to train AI models. The app does not generate images or any other AI content. Full details are in the <a href="privacy-policy.html">privacy policy</a>.</p>
-
+</div>
+<div>
 <h2>Privacy</h2>
 <p>No account with us, no ads, no analytics and no tracking. You can delete all data from the phone at any time (Settings → Delete all data) and remove the app's access to your Google account at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
-
-<h2>Contact</h2>
-<p><strong>support@metrolabs.in</strong></p>
+</div>
+</div></section>
+<section class="end"><div class="wrap">
+<h2>Start with today's first expense</h2>
+<span class="store soon">Coming soon to Google Play</span>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 Metro Enterprises</span><a href="mailto:support@metrolabs.in">support@metrolabs.in</a><a href="/">Metrolabs</a><a href="privacy-policy.html">Privacy policy</a></div></footer>
 </body></html>
